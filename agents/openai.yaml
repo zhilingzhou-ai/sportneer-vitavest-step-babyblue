@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sportneer VitaVest Step Babyblue"
+  short_description: "Install the Babyblue animated desktop companion"
+  default_prompt: "Use $sportneer-vitavest-step-babyblue to install the animated desktop companion."
